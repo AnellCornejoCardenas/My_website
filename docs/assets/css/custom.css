@@ -1,0 +1,88 @@
+/* Personal additions on top of the Strata template (main.css is left untouched). */
+
+/* Show only the active language */
+html[lang="en"] body [lang="es"],
+html[lang="es"] body [lang="en"] {
+	display: none;
+}
+
+/* Portrait photo cropped to a circle */
+#header .image.avatar img {
+	aspect-ratio: 1;
+	object-fit: cover;
+	object-position: top;
+}
+
+/* Language switch */
+.language-switch button {
+	background: none;
+	border: 0;
+	border-bottom: solid 2px transparent;
+	color: inherit;
+	cursor: pointer;
+	font: inherit;
+	margin: 0 0.5em;
+	padding: 0.25em 0;
+}
+
+.language-switch button:hover,
+.language-switch button[aria-pressed="true"] {
+	border-bottom-color: currentColor;
+	color: #ffffff;
+}
+
+.language-switch button:focus-visible {
+	outline: solid 2px #ffffff;
+	outline-offset: 4px;
+}
+
+/* Research and education entries */
+.entry + .entry {
+	margin-top: 3em;
+}
+
+.entry h3 {
+	margin-bottom: 0.5em;
+}
+
+.entry p {
+	margin-bottom: 1em;
+}
+
+.entry .citation,
+.entry .place {
+	font-size: 0.9em;
+}
+
+.entry cite {
+	font-style: italic;
+}
+
+.labeled-icons a {
+	overflow-wrap: anywhere;
+}
+
+/* Research figures (click opens the full-size image) */
+.figure {
+	margin: 1.5em 0;
+}
+
+.figure > a {
+	border-bottom: 0;
+	display: block;
+}
+
+.figure img {
+	display: block;
+	height: auto;
+	width: 100%;
+}
+
+.figure.narrow img {
+	max-width: 32em;
+}
+
+.figure figcaption {
+	font-size: 0.9em;
+	margin-top: 0.75em;
+}
