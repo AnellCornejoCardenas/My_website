@@ -87,11 +87,11 @@ html[lang="es"] body [lang="en"] {
 	margin-top: 0.75em;
 }
 
-/* Night-sky background (images/bg.jpg): fills the panel and stays fixed.
+/* Observatory background (images/bg.jpg): fills the panel and stays fixed.
    !important overrides the position that the template's parallax script sets inline. */
 #header,
 #footer {
-	background-color: #18264a;
+	background-color: #2b2a2c;
 	background-position: top left, center !important;
 	background-size: auto, cover;
 }
@@ -110,4 +110,16 @@ html[lang="es"] body [lang="en"] {
 #footer .icons a,
 #footer .copyright {
 	color: rgba(255, 255, 255, 0.75);
+}
+
+/* Narrow screens: the header is short, so show the sky behind the text
+   (instead of a cropped dome) and the trees in the footer */
+@media screen and (max-width: 980px) {
+	#header {
+		background-position: top left, center top !important;
+	}
+
+	#footer {
+		background-position: top left, center bottom !important;
+	}
 }
