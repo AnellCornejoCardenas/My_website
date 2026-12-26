@@ -86,3 +86,28 @@ html[lang="es"] body [lang="en"] {
 	font-size: 0.9em;
 	margin-top: 0.75em;
 }
+
+/* Night-sky background (images/bg.jpg): fills the panel and stays fixed.
+   !important overrides the position that the template's parallax script sets inline. */
+#header,
+#footer {
+	background-color: #18264a;
+	background-position: top left, center !important;
+	background-size: auto, cover;
+}
+
+/* On desktop the footer sits inside the header, which already has the background */
+#header #footer {
+	background: none;
+}
+
+/* Lighter panel text for readability */
+#header h1 {
+	color: rgba(255, 255, 255, 0.85);
+}
+
+.language-switch,
+#footer .icons a,
+#footer .copyright {
+	color: rgba(255, 255, 255, 0.75);
+}
